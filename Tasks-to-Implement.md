@@ -8,3 +8,27 @@ Some tasks that would be good to implement:
 - bam IGV snapshots
 - bed peaks motif finding; HOMER, MEME-CHIP
 - bed peaks annotate; HOMER, R ChIPPeakAnno
+
+Potential workflows:
+## ChIP-Seq
+- fastq 
+  - FastQC
+  - Kraken
+  - Krona
+- (fastq) -> bam
+  - bowtie2
+- (bam) -> bed
+  - MACS2
+- (bam) -> bedgraph
+  - bedtools
+- (bam) -> IGV Snapshots
+  - IGV Snapshot Automator
+- (bedgraph) -> bigwig
+  - bedGraphToBigWig
+- (bed) -> motifs
+  - MEME-CHIP
+
+### HOMER workflow
+- (bam) -> tag dir
+- (tagdir) -> bed
+- (bed) -> motifs

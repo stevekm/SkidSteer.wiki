@@ -10,4 +10,4 @@ Design goals & philosophy:
 
 To Be Avoided: 
 - complex branching
-- ...
+- excessively deep inheritance; currently at 2 base levels + 1 user level, try not to go any deeper
